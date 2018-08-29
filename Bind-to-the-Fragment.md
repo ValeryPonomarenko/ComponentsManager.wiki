@@ -1,0 +1,1 @@
+How to bind to the Fragment
