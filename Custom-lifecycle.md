@@ -1,0 +1,1 @@
+If you need to bind a component to the custom lifecycle
