@@ -1,5 +1,5 @@
 * How to bind to
-* * Application
-* * Activity
-* * Fragment
-* * Custom lifecycle
+  * Application
+  * Activity
+  * Fragment
+  * Custom lifecycle
