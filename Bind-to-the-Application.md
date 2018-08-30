@@ -8,7 +8,8 @@ Also, you can override the method `getComponentKey`, but it doesn't make any sen
 ```kotlin
 class App : Application(), IHasComponent {
     //...code...
-    override fun createComponent(): AppComponent = DaggerAppComponent.builder().build()
+    override fun createComponent(): AppComponent = 
+        DaggerAppComponent.builder().build()
 }
 ```
 Then you need to call the method `.bindComponent<ComponentClass>(this)`. The method checks whether the component exists in the local store or not.
@@ -26,8 +27,8 @@ class App : Application(), IHasComponent {
             .inject(this)
     }
 
-    override fun createComponent(): AppComponent = DaggerAppComponent.builder().build()
-}
+    override fun createComponent(): AppComponent = 
+        DaggerAppComponent.builder().build()
 ```
 If you are using **AndroidX**, you must use the **XInjectionManager** from "com.github.valeryponomarenko.componentsmanager:androidx:LATEST_VERSION".
 
