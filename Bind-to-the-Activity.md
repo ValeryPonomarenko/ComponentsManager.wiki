@@ -1,4 +1,4 @@
-Bind the component to the Activity is the same as bind the component to the Application class.
+Bind the component to the Activity is the same as [bind the component to the Application](https://github.com/ValeryPonomarenko/ComponentsManager/wiki/Bind-to-the-Application) class.
 
 Firstly, implement the `IHasComponent` interface in your Application class.
 
