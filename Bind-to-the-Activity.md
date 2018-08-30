@@ -31,7 +31,7 @@ class DetailsActivity : AppCompatActivity(), IHasComponent {
 ```
 After this, every activity will have its own component.
 
-In the end, bind the component to the owner by calling the `.bindComponent<ComponentClass>(this)`
+In the end, bind the component to the owner by calling the `.bindComponent<ComponentClass>(this)` method.
 ```kotlin
 class DetailsActivity : AppCompatActivity(), IHasComponent {
 
