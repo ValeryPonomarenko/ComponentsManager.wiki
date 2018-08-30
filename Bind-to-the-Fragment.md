@@ -14,6 +14,7 @@ class FragmentA : Fragment(), IHasComponent {
             .inject(this)
     }
 
-    override fun createComponent(): FeatureAComponent = DaggerFeatureAComponent.builder().build()
+    override fun createComponent(): FeatureAComponent = 
+        DaggerFeatureAComponent.builder().build()
 }
 ```
