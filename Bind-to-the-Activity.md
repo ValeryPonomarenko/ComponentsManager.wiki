@@ -20,14 +20,9 @@ class DetailsActivity : AppCompatActivity(), IHasComponent {
     }
 
     private val extraId by lazy { intent.getIntExtra(EXTRA_ID, -1) }
+   
+    //...code...
 
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        XInjectionManager.instance
-            .bindComponent<DetailsComponent>(this)
-            .inject(this)
-    }
-    
     override fun createComponent(): DetailsComponent =
         DaggerDetailsComponent.builder().build()
 
@@ -35,3 +30,20 @@ class DetailsActivity : AppCompatActivity(), IHasComponent {
 }
 ```
 After this, every activity will have its own component.
+
+In the end, bind the component to the owner by calling the `.bindComponent<ComponentClass>(this)`
+```kotlin
+class DetailsActivity : AppCompatActivity(), IHasComponent {
+
+    //...code...
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        XInjectionManager.instance
+            .bindComponent<DetailsComponent>(this)
+            .inject(this)
+    }
+   
+    //...code...
+}
+```
