@@ -25,7 +25,8 @@ class FragmentC : Fragment(), IHasComponent {
 
     override fun onResume() {
         super.onResume()
-        storedComponent = XInjectionManager.instance.bindComponentToCustomLifecycle<FeatureCComponent>(this)
+        storedComponent = 
+            XInjectionManager.instance.bindComponentToCustomLifecycle(this)
         storedComponent?.component?.inject(this)
     }
     
