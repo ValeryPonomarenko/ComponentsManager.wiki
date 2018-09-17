@@ -21,7 +21,7 @@ class App : Application(), IHasComponent {
         DaggerAppComponent.builder().build()
 }
 ```
-Then you need to call the method `.bindComponent<ComponentClass>(this)`. The method checks whether the component exists in the local store or not.
+Then you need to call the method `.bindComponent<ComponentClass>(this)` to get the component. The method checks whether the component exists in the local store or not.
 * If the component doesn't exist in the local store, the library gets a component by calling the `createComponent` method of the owner and binds the component with the key that is provided by the `getComponentKey` method and finally returns the component.
 * But if the component exists, the library just returns it.
 
