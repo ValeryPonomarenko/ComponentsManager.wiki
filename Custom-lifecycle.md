@@ -1,12 +1,12 @@
 If you want to manage the component's lifecycle by yourself, you can do it by using the `bindComponentToCustomLifecycle<ComponentClass>(this)` method. Let's see how it works.
 
-Implement the `IHasComponent` interface, override the `createComponent` and `getComponentKey` (if you want) methods, as usual.
+Implement the `IHasComponent` interface, override the `getComponent` and `getComponentKey` (if you want) methods, as usual.
 ```kotlin
 class FragmentC : Fragment(), IHasComponent {
 
     //...code...
 
-    override fun createComponent(): FeatureCComponent = 
+    override fun getComponent(): FeatureCComponent = 
         DaggerFeatureCComponent.builder().build()
 }
 ```
