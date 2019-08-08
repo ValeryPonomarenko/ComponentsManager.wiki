@@ -1,7 +1,7 @@
 Bind the component to the Fragment is the same as [bind the component to the Activity](https://github.com/ValeryPonomarenko/ComponentsManager/wiki/Bind-to-the-Activity) class.
 
 1. Implement the IHasComponent interface;
-2. Override the createComponent method;
+2. Override the getComponent method;
 3. Override the getComponentKey method (if needed);
 4. Bind the component to the fragment.
 ```kotlin
@@ -14,7 +14,7 @@ class FragmentA : Fragment(), IHasComponent {
             .inject(this)
     }
 
-    override fun createComponent(): FeatureAComponent = 
+    override fun getComponent(): FeatureAComponent = 
         DaggerFeatureAComponent.builder().build()
 }
 ```
